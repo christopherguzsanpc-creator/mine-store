@@ -18,7 +18,9 @@
       "usado": false
     }
   ],
-  "esperas": {},
+  "esperas": {
+    "kittymiau__mine-banco": 1797108204883
+  },
   "desbloqueos": {
     "chrispro32__mine-banco__v1.0": {
       "fecha": 1796958079606,
