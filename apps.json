@@ -1,0 +1,61 @@
+{
+  "apps": [
+    {
+      "id": "mine-banco",
+      "name": "Mine-Banco",
+      "dev": "Mine-Banco INC",
+      "cat": "Finanzas",
+      "version": "1.0",
+      "size": "12.4 MB",
+      "sizeBytes": 13002342,
+      "rate": "4.9 ★",
+      "age": "Apto +11",
+      "disponible": true,
+      "apk": "apks/mine-banco.apk",
+      "filename": "mine-banco.apk",
+      "logo": "assets/mine-banco-logo.png",
+      "short": "Banca digital en Pesos Minecraft con biometría y Gemini.",
+      "about": "Mine-Banco es la aplicación oficial de banca digital creada por Mine-Banco INC para administrar tus Pesos Minecraft (PM), transferir al instante, realizar canjes en Bs., operar en el cajero físico de billetes de 200 PM, usar tu tarjeta virtual y consultar dudas con Gemini, el asistente oficial integrado.",
+      "bullets": [
+        "Inicio de sesión rápido protegido con huella, rostro o PIN.",
+        "Transferencias en PM, canje en Bs. y cajero físico de 200 PM.",
+        "Asistente oficial Gemini integrado con diseño Material You.",
+        "Chat entre contactos, notificaciones en vivo y tema claro/oscuro."
+      ],
+      "tags": ["Finanzas", "Material You", "Biometría", "Gemini"],
+      "screenshots": [
+        { "src": "assets/mb-1.png", "label": "Acceso biométrico" },
+        { "src": "assets/mb-2.png", "label": "Panel principal" },
+        { "src": "assets/mb-3.png", "label": "Asistente Gemini" }
+      ]
+    },
+    {
+      "id": "mine-games",
+      "name": "Mine-Games",
+      "dev": "Mine-Banco INC",
+      "cat": "Entretenimiento",
+      "version": "Próximamente",
+      "size": "-- MB",
+      "sizeBytes": 0,
+      "rate": "Pronto",
+      "age": "Apto +11",
+      "disponible": false,
+      "apk": "apks/mine-games.apk",
+      "filename": "mine-games.apk",
+      "logo": "assets/mine-games-logo.png",
+      "short": "Arcade con 6 minijuegos conectados directo a tu saldo de Mine-Banco.",
+      "about": "Próximamente disponible para Android. Desarrollada por Mine-Banco INC, Mine-Games reúne 6 minijuegos oficiales conectados en tiempo real con tu cuenta de Mine-Banco y tu Bolsa de Juego.",
+      "bullets": [
+        "Incluye Carrera HD, Tres en Raya, Cohete Crash, Busca-Gemas, Número Secreto y Simón Colores.",
+        "Bono único de bienvenida (+15 PM) y cobro directo al banco.",
+        "Ranking Global en vivo y tema oscuro sincronizado con Mine-Banco."
+      ],
+      "tags": ["Arcade", "Minijuegos", "Próximamente"],
+      "screenshots": [
+        { "src": "assets/mg-1.png", "label": "Arcade Digital" },
+        { "src": "assets/mg-2.png", "label": "Carrera HD y Crash" },
+        { "src": "assets/mg-3.png", "label": "Ranking Global" }
+      ]
+    }
+  ]
+}
