@@ -18,14 +18,16 @@
       "usado": false
     }
   ],
-  "esperas": {
-    "kittymiau__mine-banco": 1797108204883
-  },
+  "esperas": {},
   "desbloqueos": {
     "chrispro32__mine-banco__v1.0": {
       "fecha": 1796958079606,
       "metodo": "codigo",
       "codigo": "MINE-2026-TEST-0001"
+    },
+    "kittymiau__mine-banco__v1.0": {
+      "fecha": 1797108299261,
+      "metodo": "24h"
     }
   }
 }
