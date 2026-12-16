@@ -18,9 +18,7 @@
       "usado": false
     }
   ],
-  "esperas": {
-    "ender__mine-banco": 1797288801212
-  },
+  "esperas": {},
   "desbloqueos": {
     "chrispro32__mine-banco__v1.0": {
       "fecha": 1796958079606,
@@ -29,6 +27,10 @@
     },
     "kittymiau__mine-banco__v1.0": {
       "fecha": 1797108299261,
+      "metodo": "24h"
+    },
+    "ender__mine-banco__v1.0": {
+      "fecha": 1797454027125,
       "metodo": "24h"
     }
   }
