@@ -1,8 +1,13 @@
 {
-  "usados": {},
-  "esperas": {
-    "aden__mine-banco": 1798838931149
+  "usados": {
+    "LFBKXZA2TZ75BKTY": {
+      "codigo": "LFBK-XZA2-TZ75-BKTY",
+      "usuario": "aden",
+      "app": "mine-banco",
+      "fecha": 1798752740080
+    }
   },
+  "esperas": {},
   "desbloqueos": {
     "chrispro32__mine-banco__v1.0": {
       "fecha": 1796958079606,
@@ -16,6 +21,11 @@
     "ender__mine-banco__v1.0": {
       "fecha": 1797454027125,
       "metodo": "24h"
+    },
+    "aden__mine-banco__v1.0": {
+      "fecha": 1798752740080,
+      "metodo": "codigo",
+      "codigo": "LFBK-XZA2-TZ75-BKTY"
     }
   },
   "historial": {
@@ -29,6 +39,13 @@
       }
     ],
     "aden": [
+      {
+        "fecha": 1798752740081,
+        "tipo": "in",
+        "titulo": "Desbloqueo: Mine-Banco",
+        "det": "v1.0 • Código canjeado",
+        "monto": "Código"
+      },
       {
         "fecha": 1798752531149,
         "tipo": "sys",
