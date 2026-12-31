@@ -1,6 +1,8 @@
 {
   "usados": {},
-  "esperas": {},
+  "esperas": {
+    "aden__mine-banco": 1798838931149
+  },
   "desbloqueos": {
     "chrispro32__mine-banco__v1.0": {
       "fecha": 1796958079606,
@@ -24,6 +26,15 @@
         "titulo": "Descarga: Mine-Banco",
         "det": "Versión 1.0 (18.07 MB)",
         "monto": "APK"
+      }
+    ],
+    "aden": [
+      {
+        "fecha": 1798752531149,
+        "tipo": "sys",
+        "titulo": "Espera iniciada: Mine-Banco",
+        "det": "Disponible en 24 horas",
+        "monto": "24h"
       }
     ]
   },
