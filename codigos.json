@@ -26,5 +26,16 @@
         "monto": "APK"
       }
     ]
+  },
+  "resenas": {
+    "mine-banco": [
+      {
+        "user": "chrispro32",
+        "nombre": "Christopher Guzmán",
+        "estrellas": 5,
+        "texto": "Buena App xD se merece 5 estrellas aúnque la hize yo, re XD.",
+        "fecha": 1798744533336
+      }
+    ]
   }
 }
